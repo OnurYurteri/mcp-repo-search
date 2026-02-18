@@ -1,0 +1,18 @@
+{
+  "name": "mcp-repo-search",
+  "version": "1.0.0",
+  "description": "MCP server for searching code across multiple repositories in a workspace directory",
+  "type": "module",
+  "bin": {
+    "mcp-repo-search": "./index.js"
+  },
+  "keywords": ["mcp", "search", "ripgrep", "monorepo", "cursor", "claude"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.0"
+  }
+}
